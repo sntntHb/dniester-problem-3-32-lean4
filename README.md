@@ -1,5 +1,7 @@
 # Negative Resolution of Dniester Notebook Problem 3.32 (`MATH-10009`, A. V. Grishin)
 
+[![unsolved-science PR #4899](https://img.shields.io/badge/unsolved--science-PR%20%234899-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4899)
+
 This repository contains a complete, machine-verified disproof of **Problem 3.32** (A. V. Grishin) from:
 
 > *The Dniester Notebook: Unsolved Problems in the Theory of Rings and Modules* (4th Russian edition, 1993; English translation by M. R. Bremner & M. V. Kochetov, Chapman & Hall/CRC, 2006).
