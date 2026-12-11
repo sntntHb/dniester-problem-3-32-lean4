@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4899](https://img.shields.io/badge/unsolved--science-PR%20%234899-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4899)
 [![Verify Lean 4](https://github.com/sntntHb/dniester-problem-3-32-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/dniester-problem-3-32-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075928.svg)](https://doi.org/10.5281/zenodo.25075928)
 
 This repository contains a complete, machine-verified disproof of **Problem 3.32** (A. V. Grishin) from:
 
