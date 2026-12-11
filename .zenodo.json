@@ -1,0 +1,16 @@
+{
+  "title": "Negative Resolution of Dniester Notebook Problem 3.32 (MATH-10009, A. V. Grishin)",
+  "description": "Pure Lean 4 (Init-only) negative resolution of Dniester Notebook Problem 3.32 (A. V. Grishin, MATH-10009): explicit 11-dimensional associative algebra satisfying the full order-3 Capelli identity yet violating a universal identity of all 2-dimensional algebras",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Dniester Notebook Problem 3.32 (MATH-10009, A. V. Grishin)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/dniester-problem-3-32-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
